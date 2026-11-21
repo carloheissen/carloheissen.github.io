@@ -10,16 +10,16 @@ permalink: /talks/
 
 ## Upcoming:
 
-- Seminar at [AEI Potsdam](https://www.aei.mpg.de/astro-cosmo-rel) (28 October 2026)
 - [Forum de la théorie au CEA](https://indico.in2p3.fr/event/39864/) (Saclay, 9-10 December 2026)
 
 ## Conference organization:
 
 - [SharPRedGW](https://indico.ijclab.in2p3.fr/event/14294/) <br>
-Sharpening Predictions for the Gravitational-Wave Era, [Institut Pascal](https://www.institut-pascal.universite-paris-saclay.fr/) workshop (Paris-Saclay, 12-30 April 2027) 
-
-- [XXII Avogadro Meeting](https://agenda.infn.it/event/53745/) on Strings, Supergravity and Gauge Theories (Genoa, 16-18 December 2026) <br>
+Sharpening Predictions for the Gravitational-Wave Era, [Institut Pascal](https://www.institut-pascal.universite-paris-saclay.fr/) workshop (Paris-Saclay, 12-30 April 2027)
+<br>
 > <font color="red">Registrations are open!</font>
+
+- [XXII Avogadro Meeting](https://agenda.infn.it/event/53745/) on Strings, Supergravity and Gauge Theories (Genoa, 16-18 December 2026) 
 
 - [XXI Avogadro Meeting](https://agenda.infn.it/event/47385/overview) on Strings, Supergravity and Gauge Theories (Catania, 17-19 December 2025)
 
@@ -66,6 +66,7 @@ Sharpening Predictions for the Gravitational-Wave Era, [Institut Pascal](https:/
 
 ## Seminars:
 
+- [AEI Potsdam](https://www.aei.mpg.de/astro-cosmo-rel) (October 2026)
 - University of Edinburgh (May 2026)
 - BUAP ["The Search for New Physics in Accelerators and the Cosmos"](https://indico.buap.mx/event/124/), Puebla, Mexico, (Online, February 2026)
 - [Seed Seminar](https://seedseminar.apps.math.cnrs.fr/talks/talk72/) (IHES, Bures-sur-Yvette, February 2026)-[video](https://youtu.be/iEwhU28IaA8?si=YFZpZx7UxMfEytJW)
